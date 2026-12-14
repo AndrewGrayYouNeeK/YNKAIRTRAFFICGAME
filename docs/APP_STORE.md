@@ -7,8 +7,8 @@ Copy the fields below into App Store Connect. Limits are Apple's current field l
 | Field | Value |
 | --- | --- |
 | Name | YNK Air Traffic |
-| Bundle ID | `com.youneek.airtraffic` |
-| SKU | `ynk-air-traffic-ios` |
+| Bundle ID | `com.youneek.ynkairtraffic` |
+| SKU | `ynk-air-traffic-ios2` |
 | Primary category | Games |
 | Secondary category | Simulation |
 | Subtitle (30) | Speak clearances. Land planes |

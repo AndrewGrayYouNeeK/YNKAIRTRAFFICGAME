@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: "com.youneek.airtraffic",
+  appId: "com.youneek.ynkairtraffic",
   appName: "YNK Air Traffic",
   webDir: "dist",
   backgroundColor: "#07140c",

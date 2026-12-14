@@ -20,7 +20,7 @@ function includes(needle) {
 }
 
 need("ios/App/App.xcodeproj/project.pbxproj", (text) => (
-  text.includes("com.youneek.airtraffic")
+  text.includes("com.youneek.ynkairtraffic")
   && text.includes("MARKETING_VERSION = 1.0.0")
   && text.includes("CURRENT_PROJECT_VERSION = 1;")
 ));

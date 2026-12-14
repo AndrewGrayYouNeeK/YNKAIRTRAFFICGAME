@@ -2,7 +2,7 @@
 
 default_platform(:ios)
 
-BUNDLE_ID = "com.youneek.airtraffic"
+BUNDLE_ID = "com.youneek.ynkairtraffic"
 # Fastfile lives in fastlane/; repo root is the parent.
 PROJECT_ROOT = File.expand_path("..", __dir__)
 XCODEPROJ = File.join(PROJECT_ROOT, "ios", "App", "App.xcodeproj")
