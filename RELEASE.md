@@ -9,7 +9,7 @@ The web app is unchanged as a website: `npm install`, `npm run dev`, and `npm ru
 | Item | Value |
 | --- | --- |
 | Name on the home screen | YNK Air Traffic |
-| Bundle ID | `com.youneek.airtraffic` |
+| Bundle ID | `com.youneek.ynkairtraffic` |
 | Version | 1.0.0 |
 | Build | 1 |
 | Orientation | Landscape, iPhone and iPad |
@@ -25,10 +25,10 @@ Open `ios/App/App.xcworkspace` if it exists, otherwise `ios/App/App.xcodeproj`. 
    - Platforms: iOS
    - Name: YNK Air Traffic. If Apple says the name is taken, use `YNK Air Traffic Control` and tell the developer who updates the Xcode display name.
    - Primary language: English (U.S.)
-   - Bundle ID: register `com.youneek.airtraffic` as an explicit App ID with no extra capabilities except the defaults. Do not enable Push, iCloud, or Sign in with Apple.
-   - SKU: `ynk-air-traffic-ios`
+   - Bundle ID: register `com.youneek.ynkairtraffic` as an explicit App ID with no extra capabilities except the defaults. Do not enable Push, iCloud, or Sign in with Apple.
+   - SKU: `ynk-air-traffic-ios2`
    - User access: full access
-3. In Certificates, Identifiers & Profiles, create an **Apple Distribution** certificate and an **App Store** provisioning profile for `com.youneek.airtraffic`. Xcode can create both for you in step 6 if you would rather click through the dialogs.
+3. In Certificates, Identifiers & Profiles, create an **Apple Distribution** certificate and an **App Store** provisioning profile for `com.youneek.ynkairtraffic`. Xcode can create both for you in step 6 if you would rather click through the dialogs.
 4. Host `public/privacy.html` at a public https URL. The listing copy and the nutrition-label answers are in `docs/APP_STORE.md` and `PRIVACY.md`.
 5. Put a real support URL in App Store Connect. `docs/APP_STORE.md` marks both URLs as `REPLACE_ME`.
 
@@ -94,15 +94,15 @@ Apple's first review is the step that can reject the app. The usual risks for th
 GitHub Actions workflow: `.github/workflows/ios-testflight.yml`
 
 - Runner: **`macos-26`** (Xcode 26 / iOS 26 SDK — required for new App Store uploads)
-- Bundle ID stays **`com.youneek.airtraffic`**
+- Bundle ID stays **`com.youneek.ynkairtraffic`**
 - App name: **YNK Air Traffic**
 - Xcode project: `ios/App/App.xcodeproj`, scheme **App**
 - Web build + Capacitor sync: `npm run ios:sync`
 - Pull requests: unsigned Xcode compile only
 - Pushes to `main` (under the watched paths) and **Run workflow**: signed App Store IPA via fastlane, then `pilot` upload to TestFlight when the secrets below are set
-- The `beta` lane reads the latest TestFlight build number for `com.youneek.airtraffic` and increments it before archiving, so each upload gets a new `CFBundleVersion`. Leave the marketing version at 1.0.0 until you bump `MARKETING_VERSION` in Xcode.
+- The `beta` lane reads the latest TestFlight build number for `com.youneek.ynkairtraffic` and increments it before archiving, so each upload gets a new `CFBundleVersion`. Leave the marketing version at 1.0.0 until you bump `MARKETING_VERSION` in Xcode.
 
-App Store Connect must already have an iOS app whose Bundle ID is exactly `com.youneek.airtraffic`. The API cannot create that listing; create it once in the App Store Connect website (name **YNK Air Traffic**, English (U.S.), SKU `ynk-air-traffic-ios`) before the first upload.
+App Store Connect must already have an iOS app whose Bundle ID is exactly `com.youneek.ynkairtraffic`. The API cannot create that listing; create it once in the App Store Connect website (name **YNK Air Traffic**, English (U.S.), SKU `ynk-air-traffic-ios2`) before the first upload.
 
 ### Required repository secrets
 
@@ -135,7 +135,7 @@ The older manual-signing workflow (`.github/workflows/ios-release.yml`) and the 
 ### Run the workflow
 
 1. Confirm the required secrets are present (and add the recommended `.p12` pair if you have it).
-2. Confirm App Store Connect has an iOS app whose Bundle ID is exactly `com.youneek.airtraffic`.
+2. Confirm App Store Connect has an iOS app whose Bundle ID is exactly `com.youneek.ynkairtraffic`.
 3. Actions → **iOS build / TestFlight** → **Run workflow**, or merge to `main` under the watched paths.
    Pull requests only run the unsigned Xcode 26 compile; signed archive + TestFlight upload run on `main` pushes and `workflow_dispatch`.
 

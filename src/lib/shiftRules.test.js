@@ -168,7 +168,7 @@ test("the iOS TestFlight workflow uses API-key signing and an unsigned PR compil
   assert.equal(workflow.includes("APP_STORE_CONNECT_API_KEY_BASE64"), false);
   assert.equal(workflow.includes("IOS_PROVISION_PROFILE_BASE64"), false);
 
-  assert.match(fastfile, /BUNDLE_ID = "com\.youneek\.airtraffic"/);
+  assert.match(fastfile, /BUNDLE_ID = "com\.youneek\.ynkairtraffic"/);
   assert.match(fastfile, /latest_testflight_build_number/);
   assert.match(fastfile, /increment_build_number/);
   assert.match(fastfile, /YNKAirTraffic\.ipa/);
